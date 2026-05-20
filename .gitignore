@@ -1,0 +1,40 @@
+# ========================
+# NexusRAG — .gitignore
+# ========================
+
+# --- Python / Backend ---
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# NEVER commit secrets
+backend/.env
+
+# Test artifacts
+backend/operation_skyfire.txt
+
+# --- Node / Frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# --- OS & Editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Logs ---
+*.log
+npm-debug.log*
